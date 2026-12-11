@@ -2,6 +2,24 @@ apiVersion: v1
 entries:
   jit-access:
   - apiVersion: v2
+    appVersion: v0.3.1
+    created: "2026-12-11T01:38:31.295410262Z"
+    description: Helm chart for the jit-access controller
+    digest: 9cca76be9ba7fd121cd763e312bc03b7cb8206b93990b4c26c0ad5f8bba8dca4
+    home: https://github.com/ItsThatDude/jit-access-controller
+    keywords:
+    - just-in-time
+    - jit
+    - access
+    - rbac
+    name: jit-access
+    sources:
+    - https://github.com/ItsThatDude/jit-access-controller
+    type: application
+    urls:
+    - jit-access-0.8.2.tgz
+    version: 0.8.2
+  - apiVersion: v2
     appVersion: 0.1.1
     created: "2026-11-06T08:52:20.87945393Z"
     description: Helm chart for the jit-access controller
@@ -791,4 +809,4 @@ entries:
     urls:
     - vein-k8s-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-06T08:52:20.879734457Z"
+generated: "2026-12-11T01:38:31.295661419Z"
